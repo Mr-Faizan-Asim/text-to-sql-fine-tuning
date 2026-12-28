@@ -1,0 +1,221 @@
+{
+  "data": {
+    "raw_train": 100000,
+    "raw_test": 5851,
+    "train_filter": {
+      "does not run in SQLite": 21686,
+      "empty result": 14125,
+      "kept": 53711,
+      "not a SELECT": 10243,
+      "multiple statements": 235
+    },
+    "test_filter": {
+      "kept": 3184,
+      "not a SELECT": 613,
+      "empty result": 835,
+      "does not run in SQLite": 1210,
+      "multiple statements": 9
+    },
+    "removed_for_overlap_with_test": 454,
+    "usable_train": 53254,
+    "usable_test": 3184,
+    "train": 16000,
+    "val": 400,
+    "test": 2000,
+    "shots": 3
+  },
+  "models": {
+    "Qwen2.5-Coder-0.5B": {
+      "params": 494032768,
+      "trainable": 8798208,
+      "train_rows": 15987,
+      "train_minutes": 23.4,
+      "peak_gpu_gb": 6.51,
+      "best_val_loss": 0.1835821116907075,
+      "base_zero_shot": {
+        "exec_acc": 55.2,
+        "ci95": [
+          53.0,
+          57.4
+        ],
+        "valid_sql": 89.5,
+        "exact_match": 26.4,
+        "n": 2000
+      },
+      "base_few_shot": {
+        "exec_acc": 54.4,
+        "ci95": [
+          52.3,
+          56.6
+        ],
+        "valid_sql": 86.6,
+        "exact_match": 25.6,
+        "n": 2000
+      },
+      "fine_tuned": {
+        "exec_acc": 74.6,
+        "ci95": [
+          72.7,
+          76.3
+        ],
+        "valid_sql": 97.5,
+        "exact_match": 41.1,
+        "n": 2000
+      },
+      "vs_base_zero_shot": {
+        "fixed": 452,
+        "broken": 66,
+        "log10_p": -71.0
+      },
+      "vs_base_few_shot": {
+        "fixed": 458,
+        "broken": 55,
+        "log10_p": -79.4
+      },
+      "by_complexity": {
+        "basic SQL": {
+          "n": 1040,
+          "base_zero_shot": 72.9,
+          "base_few_shot": 71.8,
+          "fine_tuned": 87.4
+        },
+        "aggregation": {
+          "n": 492,
+          "base_zero_shot": 40.9,
+          "base_few_shot": 43.5,
+          "fine_tuned": 64.6
+        },
+        "single join": {
+          "n": 257,
+          "base_zero_shot": 36.6,
+          "base_few_shot": 33.1,
+          "fine_tuned": 68.1
+        },
+        "subqueries": {
+          "n": 92,
+          "base_zero_shot": 34.8,
+          "base_few_shot": 29.3,
+          "fine_tuned": 53.3
+        },
+        "window functions": {
+          "n": 70,
+          "base_zero_shot": 12.9,
+          "base_few_shot": 8.6,
+          "fine_tuned": 24.3
+        },
+        "multiple_joins": {
+          "n": 34,
+          "base_zero_shot": 23.5,
+          "base_few_shot": 14.7,
+          "fine_tuned": 50.0
+        },
+        "set operations": {
+          "n": 15,
+          "base_zero_shot": 20.0,
+          "base_few_shot": 26.7,
+          "fine_tuned": 40.0
+        }
+      },
+      "remaining_errors": {
+        "runs, wrong rows": 459,
+        "does not run": 50
+      }
+    },
+    "Qwen2.5-Coder-1.5B": {
+      "params": 1543714304,
+      "trainable": 18464768,
+      "train_rows": 15987,
+      "train_minutes": 58.1,
+      "peak_gpu_gb": 13.37,
+      "best_val_loss": 0.15505740398560866,
+      "base_zero_shot": {
+        "exec_acc": 58.6,
+        "ci95": [
+          56.5,
+          60.8
+        ],
+        "valid_sql": 93.1,
+        "exact_match": 30.1,
+        "n": 2000
+      },
+      "base_few_shot": {
+        "exec_acc": 62.7,
+        "ci95": [
+          60.6,
+          64.8
+        ],
+        "valid_sql": 93.1,
+        "exact_match": 30.8,
+        "n": 2000
+      },
+      "fine_tuned": {
+        "exec_acc": 75.0,
+        "ci95": [
+          73.0,
+          76.8
+        ],
+        "valid_sql": 98.4,
+        "exact_match": 41.1,
+        "n": 2000
+      },
+      "vs_base_zero_shot": {
+        "fixed": 405,
+        "broken": 78,
+        "log10_p": -53.6
+      },
+      "vs_base_few_shot": {
+        "fixed": 337,
+        "broken": 92,
+        "log10_p": -33.2
+      },
+      "by_complexity": {
+        "basic SQL": {
+          "n": 1040,
+          "base_zero_shot": 77.0,
+          "base_few_shot": 77.8,
+          "fine_tuned": 85.8
+        },
+        "aggregation": {
+          "n": 492,
+          "base_zero_shot": 36.6,
+          "base_few_shot": 49.6,
+          "fine_tuned": 67.7
+        },
+        "single join": {
+          "n": 257,
+          "base_zero_shot": 50.6,
+          "base_few_shot": 53.3,
+          "fine_tuned": 72.8
+        },
+        "subqueries": {
+          "n": 92,
+          "base_zero_shot": 39.1,
+          "base_few_shot": 42.4,
+          "fine_tuned": 45.7
+        },
+        "window functions": {
+          "n": 70,
+          "base_zero_shot": 11.4,
+          "base_few_shot": 14.3,
+          "fine_tuned": 25.7
+        },
+        "multiple_joins": {
+          "n": 34,
+          "base_zero_shot": 44.1,
+          "base_few_shot": 38.2,
+          "fine_tuned": 64.7
+        },
+        "set operations": {
+          "n": 15,
+          "base_zero_shot": 13.3,
+          "base_few_shot": 13.3,
+          "fine_tuned": 33.3
+        }
+      },
+      "remaining_errors": {
+        "runs, wrong rows": 468,
+        "does not run": 33
+      }
+    }
+  }
+}

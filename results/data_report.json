@@ -1,0 +1,25 @@
+{
+  "raw_train": 100000,
+  "raw_test": 5851,
+  "train_filter": {
+    "does not run in SQLite": 21686,
+    "empty result": 14125,
+    "kept": 53711,
+    "not a SELECT": 10243,
+    "multiple statements": 235
+  },
+  "test_filter": {
+    "kept": 3184,
+    "not a SELECT": 613,
+    "empty result": 835,
+    "does not run in SQLite": 1210,
+    "multiple statements": 9
+  },
+  "removed_for_overlap_with_test": 454,
+  "usable_train": 53254,
+  "usable_test": 3184,
+  "train": 16000,
+  "val": 400,
+  "test": 2000,
+  "shots": 3
+}

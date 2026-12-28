@@ -1,0 +1,78 @@
+{
+  "Qwen2.5-Coder-0.5B": {
+    "strict": {
+      "base_zero_shot": 55.2,
+      "base_few_shot": 54.4,
+      "fine_tuned": 74.6
+    },
+    "lenient": {
+      "base_zero_shot": 55.8,
+      "base_few_shot": 55.5,
+      "fine_tuned": 76.2
+    },
+    "by_similarity": {
+      "very similar, 0.8 or more": {
+        "n": 126,
+        "base_zero_shot": 55.6,
+        "base_few_shot": 57.9,
+        "fine_tuned": 80.2
+      },
+      "0.6 to 0.8": {
+        "n": 463,
+        "base_zero_shot": 60.9,
+        "base_few_shot": 59.0,
+        "fine_tuned": 79.7
+      },
+      "0.4 to 0.6": {
+        "n": 950,
+        "base_zero_shot": 56.6,
+        "base_few_shot": 55.7,
+        "fine_tuned": 75.1
+      },
+      "least similar, under 0.4": {
+        "n": 461,
+        "base_zero_shot": 46.6,
+        "base_few_shot": 46.2,
+        "fine_tuned": 66.8
+      }
+    }
+  },
+  "Qwen2.5-Coder-1.5B": {
+    "strict": {
+      "base_zero_shot": 58.6,
+      "base_few_shot": 62.7,
+      "fine_tuned": 75.0
+    },
+    "lenient": {
+      "base_zero_shot": 59.2,
+      "base_few_shot": 63.8,
+      "fine_tuned": 77.5
+    },
+    "by_similarity": {
+      "very similar, 0.8 or more": {
+        "n": 126,
+        "base_zero_shot": 63.5,
+        "base_few_shot": 69.0,
+        "fine_tuned": 79.4
+      },
+      "0.6 to 0.8": {
+        "n": 463,
+        "base_zero_shot": 62.6,
+        "base_few_shot": 67.4,
+        "fine_tuned": 81.0
+      },
+      "0.4 to 0.6": {
+        "n": 950,
+        "base_zero_shot": 59.6,
+        "base_few_shot": 62.8,
+        "fine_tuned": 75.5
+      },
+      "least similar, under 0.4": {
+        "n": 461,
+        "base_zero_shot": 51.2,
+        "base_few_shot": 56.0,
+        "fine_tuned": 66.6
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "name": "Qwen2.5-Coder-0.5B",
+  "args": {
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "name": "Qwen2.5-Coder-0.5B",
+    "epochs": 2.0,
+    "bs": 16,
+    "micro_tokens": 3072,
+    "lr": 0.0002,
+    "r": 16,
+    "max_len": 512,
+    "eval_every": 250,
+    "gen_bs": 32,
+    "limit": 0
+  },
+  "total_params": 494032768,
+  "base_zero_shot": {
+    "n": 2000,
+    "exec_acc": 0.5525,
+    "valid": 0.8945,
+    "exact": 0.2635,
+    "gen_seconds": 169.8
+  },
+  "base_few_shot": {
+    "n": 2000,
+    "exec_acc": 0.544,
+    "valid": 0.866,
+    "exact": 0.256,
+    "gen_seconds": 231.6
+  },
+  "train_used": 15987,
+  "train_too_long": 13,
+  "trainable_params": 8798208,
+  "best_step": 2000,
+  "best_val": 0.1835821116907075,
+  "train_minutes": 23.4,
+  "steps": 2000,
+  "peak_gpu_gb": 6.51,
+  "fine_tuned": {
+    "n": 2000,
+    "exec_acc": 0.7455,
+    "valid": 0.975,
+    "exact": 0.4115,
+    "gen_seconds": 221.5
+  },
+  "total_minutes": 34.2
+}
